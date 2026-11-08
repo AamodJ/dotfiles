@@ -12,7 +12,7 @@ local function redraw_screens()
         -- print(sorted_outputs)
         for o in output do
             local m = o.current_mode
-            if o.name:match("^eDP") and m.width == 3840 then
+            if o.name:match("^eDP") and m.width == 3840 and o.scale ~= 2 then
                 o.scale = 2
             elseif o.name:match("^DP-8|^DP-10") then
                 o.scale = 1
