@@ -74,6 +74,10 @@ alias ggs="gg -s"
 alias gs="git status"
 alias gr="git remote -v"
 alias gp="git pull"
+alias gitpull="git pull"
+alias gpp="gpipi"
+alias gpipi="git push"
+alias gitpush="git push"
 
 # Ansible QOL
 alias ag="ansible-galaxy"
