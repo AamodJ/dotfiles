@@ -5,7 +5,18 @@ awful.input.keyboard_repeat_delay = 250
 awful.input.keyboard_repeat_rate = 70
 awesome._set_keyboard_setting("numlock", false)
 
-awful.input.natural_scrolling = 1
+-- awful.input.natural_scrolling = 1
+awful.input.rules = {
+    {
+        rule = { type = "touchpad" },
+        properties = { natural_scrolling = 1 },
+    },
+    {
+        rule = { type = "mouse" },
+        properties = { natural_scrolling = 1 },
+    },
+}
+
 awful.input.tap_to_click = 1
 awful.input.accel_speed = 0.25
 awful.input.disable_while_typing = 1
