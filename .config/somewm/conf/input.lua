@@ -13,7 +13,7 @@ awful.input.rules = {
     },
     {
         rule = { type = "mouse" },
-        properties = { natural_scrolling = 1 },
+        properties = { natural_scrolling = 0 },
     },
 }
 
