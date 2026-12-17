@@ -7,6 +7,9 @@ alias resource="source $XDG_CONFIG_HOME/zsh/.zshrc"
 alias install-pac="pacman -Sql | fzf --multi --preview 'pacman -Si {1}' | xargs -ro sudo pacman -S"
 alias rm-pac="pacman -Qq | fzf --multi --preview 'pacman -Qi {1}' | xargs -ro sudo pacman -Rns"
 
+# Firmware upgrade
+alias fwupg="fwupdmgr refresh; fwupdmgr get-upgrades; fwupdmgr upgrade"
+
 ## Config files
 alias cfnv="$EDITOR $XDG_CONFIG_HOME/nvim/init.lua"
 alias cfz="$EDITOR $XDG_CONFIG_HOME/zsh/.zshrc && clear && source $XDG_CONFIG_HOME/zsh/.zshrc"
@@ -37,6 +40,7 @@ alias p1="ping 1.1.1.1"
 alias pa="ping archlinux.org"
 alias mons="hyprctl monitors all | less"
 alias cls="hyprctl clients | less"
+alias tmp="cd $(mktemp -d)"
 
 alias ldock="lazydocker"
 alias pdc="podman compose down && printf '\n\nShutdown all containers complete\n\n' && podman compose up -d  "
@@ -63,9 +67,17 @@ alias vimdiff="nvim -d"
 # Fun kitty features
 alias diff="kitty +kitten diff"
 alias gd="git difftool --no-symlinks --dir-diff"
+
+# Git related
 alias gg="git log --oneline --graph"
+alias ggs="gg -s"
 alias gs="git status"
 alias gr="git remote -v"
+alias gp="git pull"
+alias gitpull="git pull"
+alias gpp="gpipi"
+alias gpipi="git push"
+alias gitpush="git push"
 
 # Ansible QOL
 alias ag="ansible-galaxy"
