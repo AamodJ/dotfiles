@@ -47,6 +47,7 @@ alias pdc="podman compose down && printf '\n\nShutdown all containers complete\n
 alias pdd="podman compose down && printf '\n\nShutdown all containers complete\n'"
 alias pddv="podman compose down -v && printf '\n\nShutdown all containers with purging data complete\n'"
 alias pds="podman ps -a"
+alias pdsr="podman stop -a && podman rm -a"
 
 ## nix
 alias hm="home-manager"
