@@ -4,6 +4,12 @@
 
 # Functions
 # Use lf to switch directories and bind it to ctrl-o
+
+# Source nix home manager session vars if defined
+if [ -f "/etc/profiles/per-user/$USER/etc/profile.d/hm-session-vars.sh" ]; then
+    source "/etc/profiles/per-user/$USER/etc/profile.d/hm-session-vars.sh"
+fi
+
 lfcd() {
     tmp="$(mktemp)"
     lf -last-dir-path="$tmp" "$@"
