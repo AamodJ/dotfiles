@@ -25,7 +25,7 @@ export TZ="Indian/Mauritius"
 # Environment variables
 export VISUAL=nvim
 export EDITOR=nvim
-export TERMINAL=kitty
+export TERMINAL=foot
 export TERM="xterm-256color"
 
 # Podman rootless
