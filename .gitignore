@@ -4,3 +4,4 @@
 .zsh_history
 .rumdl_caches
 other-aliases
+.config/rofi/scripts
