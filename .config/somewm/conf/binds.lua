@@ -227,7 +227,7 @@ awful.keyboard.append_global_keybindings({
 
 -- menu
 awful.keyboard.append_global_keybindings({
-    awful.key({ alt }, "Space", spawn("rofi -terminal kitty -show drun")),
+    awful.key({ alt }, "Space", spawn("rofi -terminal foot -show drun")),
     awful.key({ super, alt }, "m", spawn("rofi -show run")),
     awful.key({ super }, "Space", spawn("rofi -show calc -no-show-match -no-sort")),
     awful.key({ super }, "r", spawn("rofi -show emoji")),

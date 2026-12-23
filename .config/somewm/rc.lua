@@ -27,7 +27,7 @@ _G.super = "Mod4"
 _G.alt = "Mod1"
 _G.ctrl = "Control"
 _G.shift = "Shift"
-_G.terminal = "kitty"
+_G.terminal = "foot"
 
 require("conf.theme")
 
